@@ -1,7 +1,6 @@
 # Saran Das — Portfolio
 
-React + Vite + Tailwind + Framer Motion + Three.js. Design based on
-[Nandu Ramineni's portfolio](https://github.com/Nandu-ramineni/Portfolio).
+
 
 **All your content is in one file: `src/data/portfolio.js`.**
 
